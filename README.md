@@ -9,7 +9,7 @@
 
     <ul>
         <li>
-            <a href="/simple-billiard-socreboard/privacy.html">
+            <a href="/simple-billiard-scoreboard/privacy.html">
                 심플 당구 스코어보드
             </a>
         </li>
